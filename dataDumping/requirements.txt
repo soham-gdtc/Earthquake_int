@@ -1,0 +1,7 @@
+pandas
+parquet
+pyarrow
+pytz
+requests
+sqlalchemy
+confluent-kafka
